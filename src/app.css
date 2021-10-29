@@ -1,0 +1,27 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 1rem;
+  background: #f0f2f5;
+}
+
+.app nav button {
+  margin-right: 0.35rem;
+}
+
+.app nav button.is-active {
+  font-weight: 700;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #ccd;
+  padding: 1rem;
+  max-width: 32rem;
+  margin-top: 0.75rem;
+}
+
+.log {
+  font-family: ui-monospace, monospace;
+  font-size: 0.85rem;
+  white-space: pre-wrap;
+}
